@@ -28,10 +28,6 @@
 
 ---
 
-### `// 01. SYSTEM MANIFESTO & RUNTIME CONFIG`
-
-
-
 ### `// 04. ARSENAL & TOOLCHAIN`
 
 <div align="center">
