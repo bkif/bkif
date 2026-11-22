@@ -31,23 +31,7 @@
 ### `// 01. SYSTEM MANIFESTO & RUNTIME CONFIG`
 
 ```ts
-export const bkif = {
-  handle: "bkif",
-  studio: "LEGACY STUDIO",
-  location: "Switzerland 🇨🇭",
-  domains: [
-    "3D Browser Games & Shaders (Three.js / WebGL2 / GLSL)",
-    "Real-Time Audio & DSP Engines (Web Audio API / PWA)",
-    "Full-Stack Web Platforms & Micro-SaaS",
-    "C# / .NET Object-Oriented Systems & Relational DBs",
-    "Automated Scrapers, Bots & Local AI Pipelines"
-  ],
-  principles: {
-    architecture: "Zero-bloat, client-side first, serverless edge execution",
-    aesthetics: "Industrial dark UI, PS2 retro grit & refractive glass — zero AI slop",
-    execution: "Build fast, benchmark everything, ship clean"
-  }
-} as const;
+
 ```
 
 <table>
