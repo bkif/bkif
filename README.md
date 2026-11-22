@@ -30,47 +30,7 @@
 
 ### `// 01. SYSTEM MANIFESTO & RUNTIME CONFIG`
 
-```ts
 
-```
-
-
-
----
-
-### `// 03. ZERO-COST ARCHITECTURE BLUEPRINT`
-
-```mermaid
-%%{init: {'theme': 'dark', 'themeVariables': { 'primaryColor': '#09090b', 'primaryTextColor': '#e4e4e7', 'primaryBorderColor': '#38bdf8', 'lineColor': '#38bdf8', 'secondaryColor': '#18181b', 'tertiaryColor': '#09090b'}}}%%
-flowchart LR
-    subgraph CLIENT ["🖥️ CLIENT RUNTIME (0ms Latency)"]
-        A[Three.js / WebGL2]
-        B[Web Audio DSP]
-        C[React + TypeScript PWA]
-    end
-
-    subgraph EDGE ["⚡ SERVERLESS & CI/CD"]
-        D[Vercel / Render Edge]
-        E[GitHub Actions Cron]
-        F[Python Scrapers / Bots]
-    end
-
-    subgraph DATA ["🗄️ PERSISTENCE"]
-        G[(Supabase Postgres)]
-        H[(SQLite Git State)]
-        I[(Docker MySQL)]
-    end
-
-    C <--> D
-    A --> C
-    B --> C
-    E --> F
-    F --> H
-    D <--> G
-    D <--> I
-```
-
----
 
 ### `// 04. ARSENAL & TOOLCHAIN`
 
