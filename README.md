@@ -48,7 +48,6 @@
 ### `// 05. LIVE GITHUB TELEMETRY`
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=bkif&show_icons=true&hide_border=true&bg_color=09090b&title_color=38bdf8&icon_color=38bdf8&text_color=e4e4e7&include_all_commits=true&count_private=true" alt="GitHub Stats" />
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bkif&layout=compact&hide_border=true&bg_color=09090b&title_color=38bdf8&text_color=e4e4e7&langs_count=6" alt="Top Languages" />
 </div>
 
