@@ -42,13 +42,6 @@
 | **Design & Local AI** | ![Figma](https://img.shields.io/badge/Figma-09090B?style=flat-square&logo=figma&logoColor=F43F5E) ![Ollama](https://img.shields.io/badge/Ollama_Local_LLM-09090B?style=flat-square&logo=ollama&logoColor=FFFFFF) ![Playwright](https://img.shields.io/badge/Playwright-09090B?style=flat-square&logo=playwright&logoColor=34D399) |
 
 ---
-
-<div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bkif&layout=compact&hide_border=true&bg_color=09090b&title_color=38bdf8&text_color=e4e4e7&langs_count=6" alt="Top Languages" />
-</div>
-
-<br/>
-
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=bkif&hide_border=true&background=09090b&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=e4e4e7&currStreakNum=ffffff&sideNums=ffffff&dates=71717a" alt="GitHub Streak" />
 </div>
