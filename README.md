@@ -1,7 +1,5 @@
 <div align="center">
 
-<!-- HERO BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,45:111827,100:0ea5e9&height=230&section=header&text=BKIF&fontSize=78&fontColor=ffffff&fontAlignY=36&desc=LEGACY%20STUDIO%20%E2%80%A2%203D%20WEB%20%26%20SYSTEMS%20ENGINEERING&descSize=16&descAlignY=60&descColor=38bdf8&animation=fadeIn" width="100%" alt="BKIF Banner" />
 
 <!-- ANIMATED TERMINAL SUBTITLE -->
 <a href="https://portfolio-bkif.vercel.app">
