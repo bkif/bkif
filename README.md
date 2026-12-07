@@ -1,6 +1,5 @@
 <div align="center">
 
-
 <!-- ANIMATED TERMINAL SUBTITLE -->
 <a href="https://portfolio-bkif.vercel.app">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=%3E_Full-Stack+%26+WebGL2%2FThree.js+Developer;%3E_Founder+%40+LEGACY+STUDIO+(PhonkChess+%26+Winterwave);%3E_Zero-Cost+Client-Side+%26+Serverless+Architectures;%3E_Software+Engineering+%40+Switzerland+%F0%9F%87%A8%F0%9F%87%AD" alt="Typing SVG" />
@@ -40,6 +39,7 @@
 | **Design & Local AI** | ![Figma](https://img.shields.io/badge/Figma-09090B?style=flat-square&logo=figma&logoColor=F43F5E) ![Ollama](https://img.shields.io/badge/Ollama_Local_LLM-09090B?style=flat-square&logo=ollama&logoColor=FFFFFF) ![Playwright](https://img.shields.io/badge/Playwright-09090B?style=flat-square&logo=playwright&logoColor=34D399) |
 
 ---
+
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=bkif&hide_border=true&background=09090b&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=e4e4e7&currStreakNum=ffffff&sideNums=ffffff&dates=71717a" alt="GitHub Streak" />
 </div>
@@ -47,7 +47,7 @@
 <br/>
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=bkif&bg_color=09090b&color=38bdf8&line=38bdf8&point=ffffff&area=true&area_color=0ea5e9&hide_border=true" alt="Contribution Graph" />
+  <img width="100%" src="./assets/activity-graph.svg" alt="Contribution Graph" />
 </div>
 
 <!-- FOOTER BANNER -->
