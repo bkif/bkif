@@ -35,10 +35,10 @@
 
 ---
 
-### `>_` FULL TECH STACK ARSENAL // 1,000 ICONS CHROMATIC WALL
+`>_` FULL TECH STACK ARSENAL
 
 <div align="center">
-  <img src="./assets/stack_wall_1.svg" width="100%" alt="Tech Stack Wall 1/5 — Crimson to Orange (200 Icons)" /><img src="./assets/stack_wall_2.svg" width="100%" alt="Tech Stack Wall 2/5 — Gold to Teal (200 Icons)" /><img src="./assets/stack_wall_3.svg" width="100%" alt="Tech Stack Wall 3/5 — Cyan to Electric Blue (200 Icons)" /><img src="./assets/stack_wall_4.svg" width="100%" alt="Tech Stack Wall 4/5 — Indigo to Magenta (200 Icons)" /><img src="./assets/stack_wall_5.svg" width="100%" alt="Tech Stack Wall 5/5 — Pink to Monochrome (200 Icons)" />
+  <img src="./assets/stack_wall_1.svg" width="100%" alt="Tech Stack 1/10" /><img src="./assets/stack_wall_2.svg" width="100%" alt="Tech Stack 2/10" /><img src="./assets/stack_wall_3.svg" width="100%" alt="Tech Stack 3/10" /><img src="./assets/stack_wall_4.svg" width="100%" alt="Tech Stack 4/10" /><img src="./assets/stack_wall_5.svg" width="100%" alt="Tech Stack 5/10" /><img src="./assets/stack_wall_6.svg" width="100%" alt="Tech Stack 6/10" /><img src="./assets/stack_wall_7.svg" width="100%" alt="Tech Stack 7/10" /><img src="./assets/stack_wall_8.svg" width="100%" alt="Tech Stack 8/10" /><img src="./assets/stack_wall_9.svg" width="100%" alt="Tech Stack 9/10" /><img src="./assets/stack_wall_10.svg" width="100%" alt="Tech Stack 10/10" />
 </div>
 
 <br/>
