@@ -1,13 +1,13 @@
 <div align="center">
 
 <!-- 3D PARAMETRIC HERO BANNER -->
-<img src="./assets/hero_banner.svg?v=6" width="100%" alt="BKIF — Full-Stack & Three.js Architect Hero Banner" />
+<img src="./assets/hero_banner.svg?v=12" width="100%" alt="BKIF — Game Developer & Three.js Architect Holiday Banner" />
 
 <br/>
 
 <!-- ANIMATED TERMINAL SUBTITLE -->
 <a href="https://portfolio-bkif.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=780&lines=%3E_Full-Stack+%26+WebGL2%2FWebGPU%2FThree.js+Architect;%3E_Founder+%40+LEGACY+STUDIO+(PhonkChess+%26+Winterwave);%3E_Zero-Cost+Client-Side+%26+Serverless+Architectures;%3E_Real-Time+3D+Shaders+%26+Systemic+Game+Engineering;%3E_Software+Engineering+%40+Switzerland+%F0%9F%87%A8%F0%9F%87%AD" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=780&lines=%3E_Game+Developer+%26+Three.js+%2F+WebGPU+Architect;%3E_Founder+%40+LEGACY+STUDIO+(PhonkChess+%26+Winterwave);%3E_Real-Time+3D+Shaders+%26+Systemic+Game+Engineering;%3E_Zero-Cost+Client-Side+%26+Serverless+Architectures;%3E_Full-Stack+Software+%26+Game+Engineering+%40+Switzerland+%F0%9F%87%A8%F0%9F%87%AD" alt="Typing SVG" />
 </a>
 
 <br/>
