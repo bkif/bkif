@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- 3D PARAMETRIC HERO BANNER -->
-<img src="./assets/hero_banner.svg" width="100%" alt="BKIF — Full-Stack & Three.js Architect Hero Banner" />
+<img src="./assets/hero_banner.svg?v=3" width="100%" alt="BKIF — Full-Stack & Three.js Architect Hero Banner" />
 
 <br/>
 
